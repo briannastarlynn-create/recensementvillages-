@@ -1,0 +1,746 @@
+[96msrc/components/public-layout.tsx[0m:[93m45[0m:[93m27[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; size: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'size' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m45[0m           <Button asChild size="sm" className="hidden sm:inline-flex">
+[7m  [0m [91m                          ~~~~[0m
+
+[96msrc/components/public-layout.tsx[0m:[93m49[0m:[93m13[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; className: string; onClick: () => void; "aria-label": string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m49[0m             variant="ghost"
+[7m  [0m [91m            ~~~~~~~[0m
+
+[96msrc/components/theme-switcher.tsx[0m:[93m23[0m:[93m17[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element[]; variant: string; size: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m23[0m         <Button variant="outline" size="sm" className="gap-2">
+[7m  [0m [91m                ~~~~~~~[0m
+
+[96msrc/components/ui/accordion.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-accordion' or its corresponding type declarations.
+
+[7m2[0m import * as AccordionPrimitive from "@radix-ui/react-accordion";
+[7m [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/alert-dialog.tsx[0m:[93m2[0m:[93m39[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-alert-dialog' or its corresponding type declarations.
+
+[7m2[0m import * as AlertDialogPrimitive from "@radix-ui/react-alert-dialog";
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/alert.tsx[0m:[93m2[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m2[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/aspect-ratio.tsx[0m:[93m1[0m:[93m39[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-aspect-ratio' or its corresponding type declarations.
+
+[7m1[0m import * as AspectRatioPrimitive from "@radix-ui/react-aspect-ratio";
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/avatar.tsx[0m:[93m4[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-avatar' or its corresponding type declarations.
+
+[7m4[0m import * as AvatarPrimitive from "@radix-ui/react-avatar";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/badge.tsx[0m:[93m2[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m2[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/badge.tsx[0m:[93m28[0m:[93m29[0m - [91merror[0m[90m TS2339: [0mProperty 'variant' does not exist on type 'BadgeProps'.
+
+[7m28[0m function Badge({ className, variant, ...props }: BadgeProps) {
+[7m  [0m [91m                            ~~~~~~~[0m
+
+[96msrc/components/ui/breadcrumb.tsx[0m:[93m2[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+
+[7m2[0m import { Slot } from "@radix-ui/react-slot";
+[7m [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/button.tsx[0m:[93m2[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+
+[7m2[0m import { Slot } from "@radix-ui/react-slot";
+[7m [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/button.tsx[0m:[93m3[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m3[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/button.tsx[0m:[93m40[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'variant' does not exist on type 'ButtonProps'.
+
+[7m40[0m   ({ className, variant, size, asChild = false, ...props }, ref) => {
+[7m  [0m [91m                ~~~~~~~[0m
+
+[96msrc/components/ui/button.tsx[0m:[93m40[0m:[93m26[0m - [91merror[0m[90m TS2339: [0mProperty 'size' does not exist on type 'ButtonProps'.
+
+[7m40[0m   ({ className, variant, size, asChild = false, ...props }, ref) => {
+[7m  [0m [91m                         ~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m5[0m:[93m60[0m - [91merror[0m[90m TS2307: [0mCannot find module 'react-day-picker' or its corresponding type declarations.
+
+[7m5[0m import { DayButton, DayPicker, getDefaultClassNames } from "react-day-picker";
+[7m [0m [91m                                                           ~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m20[0m:[93m55[0m - [91merror[0m[90m TS2339: [0mProperty 'variant' does not exist on type 'ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m20[0m   buttonVariant?: React.ComponentProps<typeof Button>["variant"];
+[7m  [0m [91m                                                      ~~~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m35[0m:[93m31[0m - [91merror[0m[90m TS7006: [0mParameter 'date' implicitly has an 'any' type.
+
+[7m35[0m         formatMonthDropdown: (date) => date.toLocaleString("default", { month: "short" }),
+[7m  [0m [91m                              ~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m108[0m:[93m18[0m - [91merror[0m[90m TS7031: [0mBinding element 'className' implicitly has an 'any' type.
+
+[7m108[0m         Root: ({ className, rootRef, ...props }) => {
+[7m   [0m [91m                 ~~~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m108[0m:[93m29[0m - [91merror[0m[90m TS7031: [0mBinding element 'rootRef' implicitly has an 'any' type.
+
+[7m108[0m         Root: ({ className, rootRef, ...props }) => {
+[7m   [0m [91m                            ~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m111[0m:[93m21[0m - [91merror[0m[90m TS7031: [0mBinding element 'className' implicitly has an 'any' type.
+
+[7m111[0m         Chevron: ({ className, orientation, ...props }) => {
+[7m   [0m [91m                    ~~~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m111[0m:[93m32[0m - [91merror[0m[90m TS7031: [0mBinding element 'orientation' implicitly has an 'any' type.
+
+[7m111[0m         Chevron: ({ className, orientation, ...props }) => {
+[7m   [0m [91m                               ~~~~~~~~~~~[0m
+
+[96msrc/components/ui/calendar.tsx[0m:[93m123[0m:[93m24[0m - [91merror[0m[90m TS7031: [0mBinding element 'children' implicitly has an 'any' type.
+
+[7m123[0m         WeekNumber: ({ children, ...props }) => {
+[7m   [0m [91m                       ~~~~~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m2[0m:[93m61[0m - [91merror[0m[90m TS2307: [0mCannot find module 'embla-carousel-react' or its corresponding type declarations.
+
+[7m2[0m import useEmblaCarousel, { type UseEmblaCarouselType } from "embla-carousel-react";
+[7m [0m [91m                                                            ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m178[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'variant' does not exist on type 'Omit<ButtonProps & RefAttributes<HTMLButtonElement>, "ref">'.
+
+[7m178[0m   ({ className, variant = "outline", size = "icon", ...props }, ref) => {
+[7m   [0m [91m                ~~~~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m178[0m:[93m38[0m - [91merror[0m[90m TS2339: [0mProperty 'size' does not exist on type 'Omit<ButtonProps & RefAttributes<HTMLButtonElement>, "ref">'.
+
+[7m178[0m   ({ className, variant = "outline", size = "icon", ...props }, ref) => {
+[7m   [0m [91m                                     ~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m184[0m:[93m9[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element[]; value?: string | number | readonly string[] | undefined; key?: Key | null | undefined; id?: string | undefined; onError?: ReactEventHandler<HTMLButtonElement> | undefined; ... 287 more ...; className: any; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m184[0m         variant={variant}
+[7m   [0m [91m        ~~~~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m206[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'variant' does not exist on type 'Omit<ButtonProps & RefAttributes<HTMLButtonElement>, "ref">'.
+
+[7m206[0m   ({ className, variant = "outline", size = "icon", ...props }, ref) => {
+[7m   [0m [91m                ~~~~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m206[0m:[93m38[0m - [91merror[0m[90m TS2339: [0mProperty 'size' does not exist on type 'Omit<ButtonProps & RefAttributes<HTMLButtonElement>, "ref">'.
+
+[7m206[0m   ({ className, variant = "outline", size = "icon", ...props }, ref) => {
+[7m   [0m [91m                                     ~~~~[0m
+
+[96msrc/components/ui/carousel.tsx[0m:[93m212[0m:[93m9[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element[]; value?: string | number | readonly string[] | undefined; key?: Key | null | undefined; id?: string | undefined; onError?: ReactEventHandler<HTMLButtonElement> | undefined; ... 287 more ...; className: any; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m212[0m         variant={variant}
+[7m   [0m [91m        ~~~~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m2[0m:[93m36[0m - [91merror[0m[90m TS2307: [0mCannot find module 'recharts' or its corresponding type declarations.
+
+[7m2[0m import * as RechartsPrimitive from "recharts";
+[7m [0m [91m                                   ~~~~~~~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m169[0m:[93m22[0m - [91merror[0m[90m TS7006: [0mParameter 'item' implicitly has an 'any' type.
+
+[7m169[0m             .filter((item) => item.type !== "none")
+[7m   [0m [91m                     ~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m170[0m:[93m19[0m - [91merror[0m[90m TS7006: [0mParameter 'item' implicitly has an 'any' type.
+
+[7m170[0m             .map((item, index) => {
+[7m   [0m [91m                  ~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m170[0m:[93m25[0m - [91merror[0m[90m TS7006: [0mParameter 'index' implicitly has an 'any' type.
+
+[7m170[0m             .map((item, index) => {
+[7m   [0m [91m                        ~~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m267[0m:[93m18[0m - [91merror[0m[90m TS7006: [0mParameter 'item' implicitly has an 'any' type.
+
+[7m267[0m         .filter((item) => item.type !== "none")
+[7m   [0m [91m                 ~~~~[0m
+
+[96msrc/components/ui/chart.tsx[0m:[93m268[0m:[93m15[0m - [91merror[0m[90m TS7006: [0mParameter 'item' implicitly has an 'any' type.
+
+[7m268[0m         .map((item) => {
+[7m   [0m [91m              ~~~~[0m
+
+[96msrc/components/ui/checkbox.tsx[0m:[93m2[0m:[93m36[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-checkbox' or its corresponding type declarations.
+
+[7m2[0m import * as CheckboxPrimitive from "@radix-ui/react-checkbox";
+[7m [0m [91m                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/collapsible.tsx[0m:[93m3[0m:[93m39[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-collapsible' or its corresponding type declarations.
+
+[7m3[0m import * as CollapsiblePrimitive from "@radix-ui/react-collapsible";
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/command.tsx[0m:[93m4[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-dialog' or its corresponding type declarations.
+
+[7m4[0m import { type DialogProps } from "@radix-ui/react-dialog";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/command.tsx[0m:[93m5[0m:[93m45[0m - [91merror[0m[90m TS2307: [0mCannot find module 'cmdk' or its corresponding type declarations.
+
+[7m5[0m import { Command as CommandPrimitive } from "cmdk";
+[7m [0m [91m                                            ~~~~~~[0m
+
+[96msrc/components/ui/context-menu.tsx[0m:[93m2[0m:[93m39[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-context-menu' or its corresponding type declarations.
+
+[7m2[0m import * as ContextMenuPrimitive from "@radix-ui/react-context-menu";
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/dialog.tsx[0m:[93m4[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-dialog' or its corresponding type declarations.
+
+[7m4[0m import * as DialogPrimitive from "@radix-ui/react-dialog";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/drawer.tsx[0m:[93m2[0m:[93m43[0m - [91merror[0m[90m TS2307: [0mCannot find module 'vaul' or its corresponding type declarations.
+
+[7m2[0m import { Drawer as DrawerPrimitive } from "vaul";
+[7m [0m [91m                                          ~~~~~~[0m
+
+[96msrc/components/ui/dropdown-menu.tsx[0m:[93m4[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-dropdown-menu' or its corresponding type declarations.
+
+[7m4[0m import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/form.tsx[0m:[93m2[0m:[93m33[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-label' or its corresponding type declarations.
+
+[7m2[0m import * as LabelPrimitive from "@radix-ui/react-label";
+[7m [0m [91m                                ~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/form.tsx[0m:[93m3[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+
+[7m3[0m import { Slot } from "@radix-ui/react-slot";
+[7m [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/form.tsx[0m:[93m11[0m:[93m8[0m - [91merror[0m[90m TS2307: [0mCannot find module 'react-hook-form' or its corresponding type declarations.
+
+[7m11[0m } from "react-hook-form";
+[7m  [0m [91m       ~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/hover-card.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-hover-card' or its corresponding type declarations.
+
+[7m2[0m import * as HoverCardPrimitive from "@radix-ui/react-hover-card";
+[7m [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/input-otp.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-hover-card' or its corresponding type declarations.
+
+[7m2[0m import * as HoverCardPrimitive from "@radix-ui/react-hover-card";
+[7m [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/label.tsx[0m:[93m4[0m:[93m33[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-label' or its corresponding type declarations.
+
+[7m4[0m import * as LabelPrimitive from "@radix-ui/react-label";
+[7m [0m [91m                                ~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/label.tsx[0m:[93m5[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m5[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/menubar.tsx[0m:[93m2[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-menubar' or its corresponding type declarations.
+
+[7m2[0m import * as MenubarPrimitive from "@radix-ui/react-menubar";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/navigation-menu.tsx[0m:[93m2[0m:[93m42[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-navigation-menu' or its corresponding type declarations.
+
+[7m2[0m import * as NavigationMenuPrimitive from "@radix-ui/react-navigation-menu";
+[7m [0m [91m                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/navigation-menu.tsx[0m:[93m3[0m:[93m21[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m3[0m import { cva } from "class-variance-authority";
+[7m [0m [91m                    ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/pagination.tsx[0m:[93m5[0m:[93m10[0m - [91merror[0m[90m TS1484: [0m'ButtonProps' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+
+[7m5[0m import { ButtonProps, buttonVariants } from "@/components/ui/button";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/components/ui/pagination.tsx[0m:[93m31[0m:[93m23[0m - [91merror[0m[90m TS2344: [0mType '"size"' does not satisfy the constraint 'keyof ButtonProps'.
+
+[7m31[0m } & Pick<ButtonProps, "size"> &
+[7m  [0m [91m                      ~~~~~~[0m
+
+[96msrc/components/ui/pagination.tsx[0m:[93m55[0m:[93m5[0m - [91merror[0m[90m TS2783: [0m'size' is specified more than once, so this usage will be overwritten.
+
+[7m55[0m     size="default"
+[7m  [0m [91m    ~~~~~~~~~~~~~~[0m
+
+  [96msrc/components/ui/pagination.tsx[0m:[93m57[0m:[93m5[0m
+    [7m57[0m     {...props}
+    [7m  [0m [96m    ~~~~~~~~~~[0m
+    This spread always overwrites this property.
+
+[96msrc/components/ui/pagination.tsx[0m:[93m68[0m:[93m5[0m - [91merror[0m[90m TS2783: [0m'size' is specified more than once, so this usage will be overwritten.
+
+[7m68[0m     size="default"
+[7m  [0m [91m    ~~~~~~~~~~~~~~[0m
+
+  [96msrc/components/ui/pagination.tsx[0m:[93m70[0m:[93m5[0m
+    [7m70[0m     {...props}
+    [7m  [0m [96m    ~~~~~~~~~~[0m
+    This spread always overwrites this property.
+
+[96msrc/components/ui/popover.tsx[0m:[93m2[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-popover' or its corresponding type declarations.
+
+[7m2[0m import * as PopoverPrimitive from "@radix-ui/react-popover";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/progress.tsx[0m:[93m4[0m:[93m36[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-progress' or its corresponding type declarations.
+
+[7m4[0m import * as ProgressPrimitive from "@radix-ui/react-progress";
+[7m [0m [91m                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/radio-group.tsx[0m:[93m2[0m:[93m38[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-radio-group' or its corresponding type declarations.
+
+[7m2[0m import * as RadioGroupPrimitive from "@radix-ui/react-radio-group";
+[7m [0m [91m                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/resizable.tsx[0m:[93m2[0m:[93m41[0m - [91merror[0m[90m TS2307: [0mCannot find module 'react-resizable-panels' or its corresponding type declarations.
+
+[7m2[0m import { Group, Panel, Separator } from "react-resizable-panels";
+[7m [0m [91m                                        ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/scroll-area.tsx[0m:[93m2[0m:[93m38[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-scroll-area' or its corresponding type declarations.
+
+[7m2[0m import * as ScrollAreaPrimitive from "@radix-ui/react-scroll-area";
+[7m [0m [91m                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/select.tsx[0m:[93m4[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-select' or its corresponding type declarations.
+
+[7m4[0m import * as SelectPrimitive from "@radix-ui/react-select";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/separator.tsx[0m:[93m2[0m:[93m37[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-separator' or its corresponding type declarations.
+
+[7m2[0m import * as SeparatorPrimitive from "@radix-ui/react-separator";
+[7m [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sheet.tsx[0m:[93m4[0m:[93m33[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-dialog' or its corresponding type declarations.
+
+[7m4[0m import * as SheetPrimitive from "@radix-ui/react-dialog";
+[7m [0m [91m                                ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sheet.tsx[0m:[93m5[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m5[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sheet.tsx[0m:[93m60[0m:[93m6[0m - [91merror[0m[90m TS2339: [0mProperty 'side' does not exist on type 'SheetContentProps'.
+
+[7m60[0m >(({ side = "right", className, children, ...props }, ref) => (
+[7m  [0m [91m     ~~~~[0m
+
+[96msrc/components/ui/sheet.tsx[0m:[93m60[0m:[93m22[0m - [91merror[0m[90m TS2339: [0mProperty 'className' does not exist on type 'SheetContentProps'.
+
+[7m60[0m >(({ side = "right", className, children, ...props }, ref) => (
+[7m  [0m [91m                     ~~~~~~~~~[0m
+
+[96msrc/components/ui/sheet.tsx[0m:[93m60[0m:[93m33[0m - [91merror[0m[90m TS2339: [0mProperty 'children' does not exist on type 'SheetContentProps'.
+
+[7m60[0m >(({ side = "right", className, children, ...props }, ref) => (
+[7m  [0m [91m                                ~~~~~~~~[0m
+
+[96msrc/components/ui/sidebar.tsx[0m:[93m2[0m:[93m22[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+
+[7m2[0m import { Slot } from "@radix-ui/react-slot";
+[7m [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sidebar.tsx[0m:[93m3[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m3[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sidebar.tsx[0m:[93m6[0m:[93m29[0m - [91merror[0m[90m TS2307: [0mCannot find module '@/hooks/use-mobile' or its corresponding type declarations.
+
+[7m6[0m import { useIsMobile } from "@/hooks/use-mobile";
+[7m [0m [91m                            ~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sidebar.tsx[0m:[93m192[0m:[93m12[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element[]; "data-sidebar": string; "data-mobile": string; className: string; style: CSSProperties; side: "left" | "right"; }' is not assignable to type 'IntrinsicAttributes & SheetContentProps & RefAttributes<any>'.
+  Property 'children' does not exist on type 'IntrinsicAttributes & SheetContentProps & RefAttributes<any>'.
+
+[7m192[0m           <SheetContent
+[7m   [0m [91m           ~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sidebar.tsx[0m:[93m270[0m:[93m7[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element[]; value?: string | number | readonly string[] | undefined; key?: Key | null | undefined; id?: string | undefined; onError?: ReactEventHandler<HTMLButtonElement> | undefined; ... 288 more ...; onClick: (event: MouseEvent<...>) => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m270[0m       variant="ghost"
+[7m   [0m [91m      ~~~~~~~[0m
+
+[96msrc/components/ui/slider.tsx[0m:[93m2[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-slider' or its corresponding type declarations.
+
+[7m2[0m import * as SliderPrimitive from "@radix-ui/react-slider";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/sonner.tsx[0m:[93m1[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m1[0m import { Toaster as Sonner } from "sonner";
+[7m [0m [91m                                  ~~~~~~~~[0m
+
+[96msrc/components/ui/switch.tsx[0m:[93m2[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-switch' or its corresponding type declarations.
+
+[7m2[0m import * as SwitchPrimitives from "@radix-ui/react-switch";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/tabs.tsx[0m:[93m2[0m:[93m32[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-tabs' or its corresponding type declarations.
+
+[7m2[0m import * as TabsPrimitive from "@radix-ui/react-tabs";
+[7m [0m [91m                               ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/toggle-group.tsx[0m:[93m4[0m:[93m39[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-toggle-group' or its corresponding type declarations.
+
+[7m4[0m import * as ToggleGroupPrimitive from "@radix-ui/react-toggle-group";
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/toggle-group.tsx[0m:[93m5[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m5[0m import { type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/toggle.tsx[0m:[93m2[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-toggle' or its corresponding type declarations.
+
+[7m2[0m import * as TogglePrimitive from "@radix-ui/react-toggle";
+[7m [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/toggle.tsx[0m:[93m3[0m:[93m40[0m - [91merror[0m[90m TS2307: [0mCannot find module 'class-variance-authority' or its corresponding type declarations.
+
+[7m3[0m import { cva, type VariantProps } from "class-variance-authority";
+[7m [0m [91m                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/tooltip.tsx[0m:[93m4[0m:[93m35[0m - [91merror[0m[90m TS2307: [0mCannot find module '@radix-ui/react-tooltip' or its corresponding type declarations.
+
+[7m4[0m import * as TooltipPrimitive from "@radix-ui/react-tooltip";
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/lib/utils.ts[0m:[93m2[0m:[93m25[0m - [91merror[0m[90m TS2307: [0mCannot find module 'tailwind-merge' or its corresponding type declarations.
+
+[7m2[0m import { twMerge } from "tailwind-merge";
+[7m [0m [91m                        ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m22[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m22[0m import { toast } from "sonner";
+[7m  [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m85[0m:[93m19[0m - [91merror[0m[90m TS2322: [0mType '{ children: (string | Element)[]; variant: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m85[0m           <Button variant="outline" onClick={exportCSV}>
+[7m  [0m [91m                  ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m145[0m:[93m48[0m - [91merror[0m[90m TS2322: [0mType '{ children: string; variant: string; className: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+
+[7m145[0m                     {h.estChefMenage && <Badge variant="secondary" className="mt-1 text-[10px]">Chef de ménage</Badge>}
+[7m   [0m [91m                                               ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m147[0m:[93m37[0m - [91merror[0m[90m TS2322: [0mType '{ children: string; variant: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+
+[7m147[0m                   <TableCell><Badge variant={h.sexe === "M" ? "default" : "outline"}>{h.sexe === "M" ? "Homme" : "Femme"}</Badge></TableCell>
+[7m   [0m [91m                                    ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m154[0m:[93m39[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; variant: string; size: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m154[0m                       <Button asChild variant="ghost" size="icon">
+[7m   [0m [91m                                      ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.index.tsx[0m:[93m159[0m:[93m35[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m159[0m                           <Button variant="ghost" size="icon"><Trash2 className="h-4 w-4 text-destructive" /></Button>
+[7m   [0m [91m                                  ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m10[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m10[0m import { toast } from "sonner";
+[7m  [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m78[0m:[93m25[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; variant: string; size: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m78[0m         <Button asChild variant="ghost" size="sm" className="-ml-2">
+[7m  [0m [91m                        ~~~~~~~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m106[0m:[93m54[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m106[0m               <Select value={f.sexe} onValueChange={(v) => setF({ ...f, sexe: v as any })}>
+[7m   [0m [91m                                                     ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m141[0m:[93m71[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m141[0m               <Select value={f.situationMatrimoniale} onValueChange={(v) => setF({ ...f, situationMatrimoniale: v as any })}>
+[7m   [0m [91m                                                                      ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m153[0m:[93m65[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m153[0m               <Select value={f.niveauEducation} onValueChange={(v) => setF({ ...f, niveauEducation: v as any })}>
+[7m   [0m [91m                                                                ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m175[0m:[93m71[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m175[0m                 <Select value={f.menageId ?? "_none"} onValueChange={(v) => setF({ ...f, menageId: v === "_none" ? undefined : v })}>
+[7m   [0m [91m                                                                      ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m185[0m:[93m73[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m185[0m                 <Select value={f.quartierId ?? "_none"} onValueChange={(v) => setF({ ...f, quartierId: v === "_none" ? undefined : v })}>
+[7m   [0m [91m                                                                        ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m195[0m:[93m81[0m - [91merror[0m[90m TS7006: [0mParameter 'c' implicitly has an 'any' type.
+
+[7m195[0m               <Checkbox id="chef" checked={!!f.estChefMenage} onCheckedChange={(c) => setF({ ...f, estChefMenage: !!c })} />
+[7m   [0m [91m                                                                                ~[0m
+
+[96msrc/routes/_admin.habitants.nouveau.tsx[0m:[93m202[0m:[93m41[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; type: "button"; variant: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m202[0m           <Button asChild type="button" variant="outline"><Link to="/habitants">Annuler</Link></Button>
+[7m   [0m [91m                                        ~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m9[0m:[93m16[0m - [91merror[0m[90m TS6133: [0m'CardContent' is declared but its value is never read.
+
+[7m9[0m import { Card, CardContent } from "@/components/ui/card";
+[7m [0m [91m               ~~~~~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m16[0m:[93m86[0m - [91merror[0m[90m TS6133: [0m'DialogTrigger' is declared but its value is never read.
+
+[7m16[0m   Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger,
+[7m  [0m [91m                                                                                     ~~~~~~~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m22[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m22[0m import { toast } from "sonner";
+[7m  [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m67[0m:[93m46[0m - [91merror[0m[90m TS7006: [0mParameter 'o' implicitly has an 'any' type.
+
+[7m67[0m         <Dialog open={!!edit} onOpenChange={(o) => !o && setEdit(null)}>
+[7m  [0m [91m                                             ~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m84[0m:[93m82[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m84[0m                   <Select value={edit?.typeLogement ?? "maison"} onValueChange={(v) => setEdit({ ...edit, typeLogement: v as any })}>
+[7m  [0m [91m                                                                                 ~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m101[0m:[93m66[0m - [91merror[0m[90m TS7006: [0mParameter 'v' implicitly has an 'any' type.
+
+[7m101[0m                 <Select value={edit?.quartierId} onValueChange={(v) => setEdit({ ...edit, quartierId: v })}>
+[7m   [0m [91m                                                                 ~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m110[0m:[93m23[0m - [91merror[0m[90m TS2322: [0mType '{ children: string; variant: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m110[0m               <Button variant="outline" onClick={() => setEdit(null)}>Annuler</Button>
+[7m   [0m [91m                      ~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m137[0m:[93m35[0m - [91merror[0m[90m TS2322: [0mType '{ children: "maison" | "appartement" | "concession" | "autre"; variant: string; className: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+
+[7m137[0m                 <TableCell><Badge variant="outline" className="capitalize">{m.typeLogement}</Badge></TableCell>
+[7m   [0m [91m                                  ~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m141[0m:[93m29[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m141[0m                     <Button variant="ghost" size="icon" onClick={() => setEdit(m)}><Pencil className="h-4 w-4" /></Button>
+[7m   [0m [91m                            ~~~~~~~[0m
+
+[96msrc/routes/_admin.menages.tsx[0m:[93m144[0m:[93m33[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m144[0m                         <Button variant="ghost" size="icon"><Trash2 className="h-4 w-4 text-destructive" /></Button>
+[7m   [0m [91m                                ~~~~~~~[0m
+
+[96msrc/routes/_admin.quartiers.tsx[0m:[93m20[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m20[0m import { toast } from "sonner";
+[7m  [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/_admin.quartiers.tsx[0m:[93m77[0m:[93m27[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m77[0m                   <Button variant="ghost" size="icon" onClick={() => setEdit(q)}><Pencil className="h-4 w-4" /></Button>
+[7m  [0m [91m                          ~~~~~~~[0m
+
+[96msrc/routes/_admin.quartiers.tsx[0m:[93m80[0m:[93m31[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; variant: string; size: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m80[0m                       <Button variant="ghost" size="icon"><Trash2 className="h-4 w-4 text-destructive" /></Button>
+[7m  [0m [91m                              ~~~~~~~[0m
+
+[96msrc/routes/_admin.quartiers.tsx[0m:[93m114[0m:[93m44[0m - [91merror[0m[90m TS7006: [0mParameter 'o' implicitly has an 'any' type.
+
+[7m114[0m       <Dialog open={!!edit} onOpenChange={(o) => !o && setEdit(null)}>
+[7m   [0m [91m                                           ~[0m
+
+[96msrc/routes/_admin.quartiers.tsx[0m:[93m135[0m:[93m21[0m - [91merror[0m[90m TS2322: [0mType '{ children: string; variant: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m135[0m             <Button variant="outline" onClick={() => setEdit(null)}>Annuler</Button>
+[7m   [0m [91m                    ~~~~~~~[0m
+
+[96msrc/routes/_admin.rapports.tsx[0m:[93m8[0m:[93m29[0m - [91merror[0m[90m TS6133: [0m'CardDescription' is declared but its value is never read.
+
+[7m8[0m import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+[7m [0m [91m                            ~~~~~~~~~~~~~~~[0m
+
+[96msrc/routes/_admin.rapports.tsx[0m:[93m8[0m:[93m46[0m - [91merror[0m[90m TS6133: [0m'CardHeader' is declared but its value is never read.
+
+[7m8[0m import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+[7m [0m [91m                                             ~~~~~~~~~~[0m
+
+[96msrc/routes/_admin.rapports.tsx[0m:[93m8[0m:[93m58[0m - [91merror[0m[90m TS6133: [0m'CardTitle' is declared but its value is never read.
+
+[7m8[0m import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+[7m [0m [91m                                                         ~~~~~~~~~[0m
+
+[96msrc/routes/_admin.rapports.tsx[0m:[93m9[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m9[0m import { toast } from "sonner";
+[7m [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/_admin.rapports.tsx[0m:[93m53[0m:[93m19[0m - [91merror[0m[90m TS2322: [0mType '{ children: (string | Element)[]; variant: string; onClick: () => void; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m53[0m           <Button variant="outline" onClick={printPage}><Printer className="mr-2 h-4 w-4" /> Imprimer</Button>
+[7m  [0m [91m                  ~~~~~~~[0m
+
+[96msrc/routes/_admin.tableau-de-bord.tsx[0m:[93m6[0m:[93m8[0m - [91merror[0m[90m TS2307: [0mCannot find module 'recharts' or its corresponding type declarations.
+
+[7m6[0m } from "recharts";
+[7m [0m [91m       ~~~~~~~~~~[0m
+
+[96msrc/routes/contact.tsx[0m:[93m8[0m:[93m23[0m - [91merror[0m[90m TS2307: [0mCannot find module 'sonner' or its corresponding type declarations.
+
+[7m8[0m import { toast } from "sonner";
+[7m [0m [91m                      ~~~~~~~~[0m
+
+[96msrc/routes/index.tsx[0m:[93m67[0m:[93m31[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; size: string; variant: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'size' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m67[0m               <Button asChild size="lg" variant="secondary" className="font-semibold">
+[7m  [0m [91m                              ~~~~[0m
+
+[96msrc/routes/index.tsx[0m:[93m72[0m:[93m31[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; size: string; variant: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'size' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m72[0m               <Button asChild size="lg" variant="outline" className="border-white/30 bg-white/10 text-white backdrop-blur hover:bg-white/20 hover:text-white">
+[7m  [0m [91m                              ~~~~[0m
+
+[96msrc/routes/index.tsx[0m:[93m158[0m:[93m31[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; size: string; variant: string; className: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'size' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m158[0m               <Button asChild size="lg" variant="secondary" className="font-semibold">
+[7m   [0m [91m                              ~~~~[0m
+
+[96msrc/routes/recensement.tsx[0m:[93m68[0m:[93m29[0m - [91merror[0m[90m TS2322: [0mType '{ children: Element; asChild: true; variant: string; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & ButtonProps & RefAttributes<HTMLButtonElement>'.
+
+[7m68[0m             <Button asChild variant="outline"><Link to="/tableau-de-bord">Espace agents</Link></Button>
+[7m  [0m [91m                            ~~~~~~~[0m
+
+[96msrc/server.ts[0m:[93m3[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"./lib/error-capture"' has no exported member 'consumeLastCapturedError'.
+
+[7m3[0m import { consumeLastCapturedError } from "./lib/error-capture";
+[7m [0m [91m         ~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/server.ts[0m:[93m4[0m:[93m33[0m - [91merror[0m[90m TS2307: [0mCannot find module './lib/error-page' or its corresponding type declarations.
+
+[7m4[0m import { renderErrorPage } from "./lib/error-page";
+[7m [0m [91m                                ~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/start.ts[0m:[93m3[0m:[93m33[0m - [91merror[0m[90m TS2307: [0mCannot find module './lib/error-page' or its corresponding type declarations.
+
+[7m3[0m import { renderErrorPage } from "./lib/error-page";
+[7m [0m [91m                                ~~~~~~~~~~~~~~~~~~[0m
+
+[96mvite.config.ts[0m:[93m7[0m:[93m30[0m - [91merror[0m[90m TS2307: [0mCannot find module '@lovable.dev/vite-tanstack-config' or its corresponding type declarations.
+
+[7m7[0m import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+[7m [0m [91m                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+Found 130 errors in 56 files.
+
+Errors  Files
+     2  src/components/public-layout.tsx[90m:45[0m
+     1  src/components/theme-switcher.tsx[90m:23[0m
+     1  src/components/ui/accordion.tsx[90m:2[0m
+     1  src/components/ui/alert-dialog.tsx[90m:2[0m
+     1  src/components/ui/alert.tsx[90m:2[0m
+     1  src/components/ui/aspect-ratio.tsx[90m:1[0m
+     1  src/components/ui/avatar.tsx[90m:4[0m
+     2  src/components/ui/badge.tsx[90m:2[0m
+     1  src/components/ui/breadcrumb.tsx[90m:2[0m
+     4  src/components/ui/button.tsx[90m:2[0m
+     8  src/components/ui/calendar.tsx[90m:5[0m
+     7  src/components/ui/carousel.tsx[90m:2[0m
+     6  src/components/ui/chart.tsx[90m:2[0m
+     1  src/components/ui/checkbox.tsx[90m:2[0m
+     1  src/components/ui/collapsible.tsx[90m:3[0m
+     2  src/components/ui/command.tsx[90m:4[0m
+     1  src/components/ui/context-menu.tsx[90m:2[0m
+     1  src/components/ui/dialog.tsx[90m:4[0m
+     1  src/components/ui/drawer.tsx[90m:2[0m
+     1  src/components/ui/dropdown-menu.tsx[90m:4[0m
+     3  src/components/ui/form.tsx[90m:2[0m
+     1  src/components/ui/hover-card.tsx[90m:2[0m
+     1  src/components/ui/input-otp.tsx[90m:2[0m
+     2  src/components/ui/label.tsx[90m:4[0m
+     1  src/components/ui/menubar.tsx[90m:2[0m
+     2  src/components/ui/navigation-menu.tsx[90m:2[0m
+     4  src/components/ui/pagination.tsx[90m:5[0m
+     1  src/components/ui/popover.tsx[90m:2[0m
+     1  src/components/ui/progress.tsx[90m:4[0m
+     1  src/components/ui/radio-group.tsx[90m:2[0m
+     1  src/components/ui/resizable.tsx[90m:2[0m
+     1  src/components/ui/scroll-area.tsx[90m:2[0m
+     1  src/components/ui/select.tsx[90m:4[0m
+     1  src/components/ui/separator.tsx[90m:2[0m
+     5  src/components/ui/sheet.tsx[90m:4[0m
+     5  src/components/ui/sidebar.tsx[90m:2[0m
+     1  src/components/ui/slider.tsx[90m:2[0m
+     1  src/components/ui/sonner.tsx[90m:1[0m
+     1  src/components/ui/switch.tsx[90m:2[0m
+     1  src/components/ui/tabs.tsx[90m:2[0m
+     2  src/components/ui/toggle-group.tsx[90m:4[0m
+     2  src/components/ui/toggle.tsx[90m:2[0m
+     1  src/components/ui/tooltip.tsx[90m:4[0m
+     1  src/lib/utils.ts[90m:2[0m
+     6  src/routes/_admin.habitants.index.tsx[90m:22[0m
+     9  src/routes/_admin.habitants.nouveau.tsx[90m:10[0m
+    10  src/routes/_admin.menages.tsx[90m:9[0m
+     5  src/routes/_admin.quartiers.tsx[90m:20[0m
+     5  src/routes/_admin.rapports.tsx[90m:8[0m
+     1  src/routes/_admin.tableau-de-bord.tsx[90m:6[0m
+     1  src/routes/contact.tsx[90m:8[0m
+     3  src/routes/index.tsx[90m:67[0m
+     1  src/routes/recensement.tsx[90m:68[0m
+     2  src/server.ts[90m:3[0m
+     1  src/start.ts[90m:3[0m
+     1  vite.config.ts[90m:7[0m
